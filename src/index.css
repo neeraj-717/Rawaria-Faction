@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Bartle&family=BBH+Sans+Bogle&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Bartle&family=Bungee+Spice&display=swap');
+@import "tailwindcss";
+
+.bbh-sans-bogle-regular {
+  font-family: "BBH Sans Bogle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.bbh-sans-bartle-regular {
+  font-family: "BBH Sans Bartle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.bbh-sans-bartle-regular {
+  font-family: "BBH Sans Bartle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.bungee-spice-regular {
+  font-family: "Bungee Spice", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+/* other styles */
+body { margin: 0; }
+
+
+html,body{
+    background-color: white;
+    color: black;
+}
+
+@layer utilities {
+  .text-glow-white {
+    text-shadow:
+      0 0 80px white,
+      0 0 20px white,
+      0 0 50px white;
+  }
+  .text-glow-black {
+    text-shadow:
+      0 0 80px black,
+      0 0 20px black,
+      0 0 50px black;
+  }
+}
+
+
